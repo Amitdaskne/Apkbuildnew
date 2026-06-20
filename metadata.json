@@ -1,0 +1,6 @@
+{
+  "name": "AmitGRAM",
+  "description": "Premium cyberpunk-themed social network with feeds, reels, chat, notification and admin panel integrated.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
